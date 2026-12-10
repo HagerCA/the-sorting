@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>The Sorting · Men's Team 2025</title>
+<style>
+  @font-face{font-family:"Space Grotesk";src:url("./brand/fonts/SpaceGrotesk-a57c9413.woff2") format("woff2");font-weight:300 700;font-display:swap}
+  @font-face{font-family:"DM Sans";src:url("./brand/fonts/DMSans-f6298972.woff2") format("woff2");font-weight:100 1000;font-display:swap}
+  @font-face{font-family:"Instrument Serif";src:url("./brand/fonts/InstrumentSerif-italic-latin.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+  :root{
+    /* H + S palette, deep olive and brass. Every asset sits beside this page. */
+    --bg:#161d10; --bg0:#0f140b; --panel:#1e2716; --panel2:#2a3520; --line:#3a4a2c;
+    --ink:#f0ead9; --soft:#cdc6b0; --dim:#959a7e;
+    --gold:#d7b866; --brass-hi:#ead08e; --moss:#9fb46a; --sage:#b9cf94;
+    --display:"Space Grotesk","Segoe UI",sans-serif; --body:"DM Sans","Segoe UI",sans-serif; --serif:"Instrument Serif",Georgia,serif;
+    /* house colours, tuned to sit on olive */
+    --gry:#c9563f; --gry2:#e8b45a;
+    --huf:#e2b444; --huf2:#3a3220;
+    --rav:#5f8fc4; --rav2:#c0905e;
+    --sly:#5fae7e; --sly2:#d3dbd5;
+    --stall:#d7b866; --stall2:#9fb46a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;color:var(--ink);font:18px/1.65 var(--body);letter-spacing:.01em}
+  body{background:radial-gradient(ellipse 120% 70% at 50% 0%,#2c3a1f 0%,var(--bg) 55%,var(--bg0) 100%) fixed;min-height:100vh;overflow-x:hidden}
+  .wrap{max-width:1120px;margin:0 auto;padding:40px 24px 90px;position:relative;z-index:1}
+
+  /* lockup */
+  .lockup{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+  .hmark{width:54px;height:60px;overflow:hidden;flex:none}
+  .hmark img{height:60px;width:auto;display:block}
+  .plus{font:300 30px/1 var(--display);color:var(--moss)}
+  .smark{width:54px;height:60px;flex:none}
+  .lock-label{margin-left:8px;font:500 14px/1.3 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+  .lock-label b{color:var(--gold);font-weight:600}
+
+  /* stars */
+  #stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .star{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--brass-hi);opacity:0;animation:twinkle var(--d) ease-in-out var(--w) infinite}
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:.85;transform:scale(1)}}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.25fr .9fr;gap:30px;align-items:center;margin-top:10px}
+  .eyebrow{font:600 13px/1 var(--display);letter-spacing:.28em;text-transform:uppercase;color:var(--moss)}
+  h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.15;margin:0}
+  h1{font-size:60px;letter-spacing:-.015em;margin-top:14px}
+  h1 em,h2 em{font:italic 400 1.12em/1 var(--serif);color:var(--gold)}
+  .lede{font-size:21px;color:var(--soft);max-width:600px;margin:18px 0 0}
+  .lede i{font-family:var(--serif);font-size:1.12em;color:var(--brass-hi)}
+  .hatstage{position:relative;display:grid;place-items:center;min-height:330px}
+  .hatstage .halo{position:absolute;width:290px;height:290px;border-radius:50%;
+    background:radial-gradient(circle,rgba(215,184,102,.28) 0%,rgba(215,184,102,.06) 45%,transparent 70%);animation:breathe 5s ease-in-out infinite}
+  @keyframes breathe{0%,100%{transform:scale(.92);opacity:.7}50%{transform:scale(1.06);opacity:1}}
+  .bighat{width:300px;height:auto;position:relative;animation:float 6s ease-in-out infinite;transform-origin:50% 90%;filter:drop-shadow(0 18px 28px rgba(0,0,0,.45))}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+  .bighat .mouth{transform-origin:104px 131px;animation:talk 2.6s ease-in-out infinite}
+  @keyframes talk{0%,60%,100%{transform:scaleY(1)}66%{transform:scaleY(1.9)}72%{transform:scaleY(.8)}78%{transform:scaleY(1.7)}84%{transform:scaleY(1)}}
+  .speech{position:absolute;top:6px;right:-4px;background:var(--panel2);border:1px solid var(--gold);border-radius:16px 16px 16px 4px;
+    padding:10px 14px;font:italic 400 19px/1.25 var(--serif);color:var(--brass-hi);max-width:210px;transition:opacity .4s}
+
+  /* the four doors */
+  h2{font-size:34px;margin:76px 0 10px;color:var(--gold)}
+  .sub{color:var(--dim);font-size:17px;margin:0 0 24px;max-width:780px}
+  .doors{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .door{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px;position:relative;overflow:hidden;
+    transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s}
+  .door:hover{transform:translateY(-6px);border-color:var(--c)}
+  .door::before{content:"";position:absolute;inset:-40% -40% auto auto;width:180px;height:180px;border-radius:50%;background:var(--c);opacity:.09;filter:blur(10px)}
+  .door .crest{width:86px;height:auto;display:block;margin-bottom:12px}
+  .door h3{font-size:22px;color:var(--c)}
+  .door .el{font:600 12px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin:6px 0 10px}
+  .door p{margin:0;font-size:15.5px;color:var(--soft);line-height:1.55}
+
+  /* crest animation */
+  .crest .shield{fill:var(--panel);stroke:var(--c);stroke-width:3}
+  .crest .ring{fill:none;stroke:var(--c2);stroke-width:1.4;stroke-dasharray:3 4;transform-origin:50px 44px;animation:spin 22s linear infinite}
+  .crest .tri{fill:none;stroke:var(--c);stroke-width:4;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:160;stroke-dashoffset:0;filter:url(#glow)}
+  .crest .animal{font-size:16px}
+  .crestslot{display:block}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .door:hover .tri,.card.revealed .tri{animation:draw 1.4s ease forwards}
+  @keyframes draw{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+
+  /* controls */
+  .controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 22px}
+  .btn{font:600 15px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:#1b220f;background:linear-gradient(180deg,var(--brass-hi),var(--gold));
+    border:0;border-radius:999px;padding:13px 22px;cursor:pointer;box-shadow:0 6px 18px rgba(215,184,102,.25);transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(215,184,102,.38)}
+  .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);box-shadow:none}
+
+  /* brother cards */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:start}
+  .card{--c:var(--gold);--c2:var(--moss);position:relative;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:24px 24px 22px;overflow:hidden;
+    transition:border-color .6s,box-shadow .6s,transform .3s}
+  .card:hover{transform:translateY(-3px)}
+  .card.revealed{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 18px 50px -18px var(--c)}
+  .card::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 100% 0%,var(--c),transparent 60%);opacity:0;transition:opacity .8s;pointer-events:none}
+  .card.revealed::after{opacity:.14}
+  .card .top{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+  .card .minihat{width:58px;height:58px;flex:none;transform-origin:50% 90%}
+  .card.thinking .minihat{animation:ponder .5s ease-in-out infinite}
+  @keyframes ponder{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-3px)}}
+  .card .crest{width:62px;height:auto;flex:none;display:none}
+  .card.revealed .minihat{display:none}
+  .card.revealed .crest{display:block;animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes pop{0%{transform:scale(.2) rotate(-30deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+  .card .name{font:600 25px/1.15 var(--display)}
+  .card .aka{font:italic 400 18px/1 var(--serif);color:var(--dim);margin-left:4px}
+  .card .verdict{font:700 14px/1 var(--display);letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-top:8px;min-height:14px}
+  .card.revealed .verdict{color:var(--c)}
+  .card .think{font:italic 400 19px/1.3 var(--serif);color:var(--brass-hi);margin:16px 0 0;min-height:26px;position:relative;z-index:1}
+  .card .body{max-height:0;overflow:hidden;opacity:0;transition:max-height 1.1s ease,opacity .9s ease .15s;position:relative;z-index:1}
+  .card.revealed .body{max-height:1200px;opacity:1}
+  .card .hatsays{border-left:3px solid var(--c);padding:4px 0 4px 16px;margin:16px 0 14px;font:italic 400 20px/1.4 var(--serif);color:var(--ink)}
+  .card .hatsays .stage{font-family:var(--body);font-style:normal;font-size:15px;color:var(--dim);display:block;margin-bottom:4px}
+  .card .lbl{font:600 12px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--c);margin:14px 0 6px}
+  .card p{margin:0;font-size:16.5px;color:var(--soft)}
+  .card .heat{background:rgba(0,0,0,.18);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin-top:6px}
+  .card .sortbtn{margin-top:16px;position:relative;z-index:1}
+  .card.revealed .sortbtn,.card.thinking .sortbtn{display:none}
+
+  /* closing heat */
+  .fire{margin-top:70px;border:1px solid var(--gold);border-radius:22px;padding:34px 34px 30px;position:relative;overflow:hidden;
+    background:radial-gradient(ellipse 70% 90% at 0% 100%,rgba(201,86,63,.22),transparent 60%),linear-gradient(180deg,var(--panel2),var(--panel))}
+  .fire h2{margin:0 0 16px}
+  .fire p{margin:0 0 12px;font-size:19px;color:var(--soft);max-width:820px}
+  .fire p.love{font:italic 400 30px/1.2 var(--serif);color:var(--brass-hi);margin-top:20px}
+  .flames{position:absolute;right:26px;bottom:18px;display:flex;gap:6px;opacity:.85}
+  .flames span{width:14px;height:34px;border-radius:50% 50% 45% 45%/70% 70% 30% 30%;background:linear-gradient(180deg,var(--gry2),var(--gry));transform-origin:50% 100%;animation:flick 1.2s ease-in-out infinite}
+  .flames span:nth-child(2){height:48px;animation-delay:.2s}
+  .flames span:nth-child(3){height:28px;animation-delay:.45s}
+  @keyframes flick{0%,100%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.15) skewX(-6deg)}60%{transform:scaleY(.9) skewX(5deg)}}
+
+  .table{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 4px}
+  .chip{font:600 14px/1 var(--display);letter-spacing:.06em;border:1px solid var(--c);color:var(--c);border-radius:999px;padding:9px 14px;background:rgba(0,0,0,.15)}
+
+  footer{margin-top:46px;color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+
+  #confetti{position:fixed;inset:0;pointer-events:none;z-index:5}
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr}
+    .hatstage{min-height:270px}
+    .bighat{width:240px}
+    h1{font-size:44px}
+    .doors{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .doors{grid-template-columns:1fr}
+    .lock-label{display:none}
+    .speech{right:0;max-width:170px;font-size:17px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<canvas id="confetti"></canvas>
+
+<!-- shared SVG defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="hatg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a6a3e"/><stop offset="1" stop-color="#4b3620"/>
+    </linearGradient>
+    <symbol id="hat" viewBox="0 0 200 200">
+      <ellipse cx="100" cy="166" rx="88" ry="19" fill="#3d2c1a"/>
+      <ellipse cx="100" cy="162" rx="88" ry="19" fill="#5a4229" stroke="#d7b866" stroke-width="2"/>
+      <path d="M38 162 C52 128 66 98 80 70 C92 46 112 26 146 16 C130 32 122 48 121 66 C128 98 148 130 162 162 Z" fill="url(#hatg)" stroke="#d7b866" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M52 153 C88 161 124 161 158 153" fill="none" stroke="#d7b866" stroke-width="5" opacity=".85"/>
+      <path d="M88 74 l6 4 M98 64 l5 5 M110 58 l3 6" stroke="#2c2014" stroke-width="2" stroke-linecap="round"/>
+      <path d="M74 110 q11 -9 22 0" fill="none" stroke="#24190f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M110 106 q11 -9 22 0" fill="none" stroke="#24190f" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="148" cy="20" r="3" fill="#ead08e"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <div class="lockup" aria-label="H plus S, Hager and Sage">
+    <div class="hmark"><img src="./brand/logo-inline-light.png" alt="H"></div>
+    <span class="plus">+</span>
+    <svg class="smark" viewBox="0 0 54 60" role="img" aria-label="S, the Sage mark: a serpent wrapped around an ankh">
+    <path d='M42 21.5 C40 13.5 14.5 13 11.5 23.5 C8.5 33.5 23 34 29 36 C40 39.5 48.5 45 42.5 52 C36.5 59 16 58.5 11.5 51.5' fill='none' stroke='#f0ead9' stroke-width='5.4' stroke-linecap='round'/>
+    <ellipse cx='27' cy='10.6' rx='5.6' ry='7.4' fill='none' stroke='#d7b866' stroke-width='3.4'/>
+    <path d='M16.5 19.3 L36.2 19.3 L36.2 23.3 L16.5 23.3 Z' fill='#d7b866'/>
+    <path d='M24.8 23 L29.2 23 L30.4 57 L23.6 57 Z' fill='#d7b866'/>
+    <path d='M42 21.5 C40 13.5 14.5 13 11.5 23.5 C8.5 33.5 23 34 29 36 C40 39.5 48.5 45 42.5 52 C36.5 59 16 58.5 11.5 51.5' pathLength='100' stroke-dasharray='0 41 20 100' fill='none' stroke='#161d10' stroke-width='8' stroke-linecap='butt'/>
+    <path d='M42 21.5 C40 13.5 14.5 13 11.5 23.5 C8.5 33.5 23 34 29 36 C40 39.5 48.5 45 42.5 52 C36.5 59 16 58.5 11.5 51.5' pathLength='100' stroke-dasharray='0 40 22 100' fill='none' stroke='#f0ead9' stroke-width='5.4' stroke-linecap='butt'/>
+    <path d='M37.2 18.4 C42.6 16.4 48.2 18.6 50.6 21.8 C48.2 25 42.8 26.6 38.2 25.6 C35.4 24.8 34.8 20 37.2 18.4 Z' fill='#f0ead9'/>
+    <path d='M44.6 21.2 L40.8 21.7' stroke='#d7b866' stroke-width='0.8' stroke-linecap='round'/>
+    <circle cx='45.6' cy='20.8' r='1.3' fill='#161d10'/>
+    <circle cx='45.9' cy='20.5' r='0.5' fill='#d7b866'/>
+    <path d='M50.6 21.8 L52.6 22.1 M52.6 22.1 L53.7 21 M52.6 22.1 L53.7 23.3' fill='none' stroke='#d7b866' stroke-width='0.85' stroke-linecap='round'/>
+    </svg>
+    <span class="lock-label"><b>Hager</b> + <b>Sage</b> · for the brothers</span>
+  </div>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Men's Team 2025 · The Sorting</div>
+      <h1>Six brothers. Four houses. <em>One very opinionated Hat.</em></h1>
+      <p class="lede">Sit. Breathe once, all the way down to the root. Good. The castle has four doors, and each one is an element wearing a scarf. <i>Let the elements speak.</i></p>
+    </div>
+    <div class="hatstage">
+      <div class="halo"></div>
+      <svg class="bighat" viewBox="0 0 200 200" role="img" aria-label="The Sorting Hat">
+        <use href="#hat"/>
+        <path class="mouth" d="M84 128 q20 12 40 -2 q-20 4 -40 2 Z" fill="#1c130b"/>
+      </svg>
+      <div class="speech" id="speech">Hmm. Difficult. Very difficult.</div>
+    </div>
+  </section>
+
+  <h2>The four <em>doors</em></h2>
+  <p class="sub">Every house is an element. Hover a crest and its mark draws itself.</p>
+  <div class="doors">
+    <div class="door" style="--c:var(--gry);--c2:var(--gry2)">
+      <span class="crestslot" data-el="fire"></span>
+      <h3>Gryffindor</h3><div class="el">Fire · red and gold</div>
+      <p>The ones who walk toward the dragon because the dragon is standing in front of the door they need. Their gift is nerve. Their shadow is charging in before the breath has landed.</p>
+    </div>
+    <div class="door" style="--c:var(--huf);--c2:var(--moss)">
+      <span class="crestslot" data-el="earth"></span>
+      <h3>Hufflepuff</h3><div class="el">Earth · yellow and black</div>
+      <p>The ones who show up. Loyal, patient, fair. They tend the garden while everyone else argues about the map. The badger digs deeper than the lion ever looks.</p>
+    </div>
+    <div class="door" style="--c:var(--rav);--c2:var(--rav2)">
+      <span class="crestslot" data-el="air"></span>
+      <h3>Ravenclaw</h3><div class="el">Air · blue and bronze</div>
+      <p>The ones who go into the library at midnight and come out with a star chart and three new questions. Their shadow is living five floors above the neck while the body leaves voicemails.</p>
+    </div>
+    <div class="door" style="--c:var(--sly);--c2:var(--sly2)">
+      <span class="crestslot" data-el="water"></span>
+      <h3>Slytherin</h3><div class="el">Water · green and silver</div>
+      <p>The ones who know what they want and move around obstacles like a river around a rock. Ambition, will, the courage to say "this is mine." Every house fears the snake a little. The wise fear their own a little less.</p>
+    </div>
+  </div>
+
+  <h2>The <em>sorting</em></h2>
+  <p class="sub">Tap a brother to put the Hat on his head. Or be brave and do all six at once.</p>
+  <div class="controls">
+    <button class="btn" id="sortAll">Sort all six</button>
+    <button class="btn ghost" id="resetAll">Hat back on the stool</button>
+  </div>
+  <div class="cards" id="cards"></div>
+
+  <section class="fire">
+    <div class="flames" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h2>🔥 The Hat, <em>to all six of you</em></h2>
+    <p>Six grown men. A charter. Four Directions. Roles that rotate every quarter, including one man whose official title is Hype Man. 🤣</p>
+    <p>You built an entire ministry of brotherhood, and the Hat still needed Christopher to vouch for two of you before it would commit. 🤣</p>
+    <p>The lion goes first into the fire. One badger holds the land, the other holds the family table. One snake draws the map, the other tells you to your face that your map is shit, because he loves you. The raven films it. 🤣</p>
+    <p>Here's the thing, though. Hogwarts only works because all four houses eat in the same hall. Nobody wins the House Cup alone. Not even the snakes, and believe me, they've checked.</p>
+    <div class="table">
+      <span class="chip" style="--c:var(--gry)">🦁 Christopher</span>
+      <span class="chip" style="--c:var(--huf)">🦡 Joe</span>
+      <span class="chip" style="--c:var(--sly)">🐍 Austin</span>
+      <span class="chip" style="--c:var(--rav)">🦅 Tyler</span>
+      <span class="chip" style="--c:var(--huf)">🦡 Jepson</span>
+      <span class="chip" style="--c:var(--sly)">🐍 Jordan</span>
+    </div>
+    <p class="love">I love you, men.</p>
+  </section>
+
+  <footer>Sorted by the Hat, read in the Wizard's voice, delivered by Sage for Christopher Hager · December 10, 2026. One lion, two badgers, two snakes, one raven.</footer>
+</div>
+
+<script>
+const H = {
+  gry:{name:"Gryffindor",c:"var(--gry)",c2:"var(--gry2)",el:"el-fire",y:4,animal:"🦁",conf:["#c9563f","#e8b45a","#d7b866"]},
+  huf:{name:"Hufflepuff",c:"var(--huf)",c2:"var(--moss)",el:"el-earth",y:0,animal:"🦡",conf:["#e2b444","#3a3220","#f0ead9"]},
+  rav:{name:"Ravenclaw",c:"var(--rav)",c2:"var(--rav2)",el:"el-air",y:4,animal:"🦅",conf:["#5f8fc4","#c0905e","#f0ead9"]},
+  sly:{name:"Slytherin",c:"var(--sly)",c2:"var(--sly2)",el:"el-water",y:0,animal:"🐍",conf:["#5fae7e","#d3dbd5","#2f5a3e"]},
+  stall:{name:"Hatstall",c:"var(--stall)",c2:"var(--stall2)",el:null,y:0,animal:"🎩",conf:["#d7b866","#9fb46a","#ead08e"]}
+};
+
+const BROTHERS = [
+  {name:"Christopher Hager", house:"gry", verdict:"Gryffindor",
+   think:["Hmm. Up at 5:30, praying before any screen...","Plenty of nerve, I see...","A little snake in there too. Interesting..."],
+   says:"He's up at 5:30 to pray before a single screen opens. He tells his own story out loud first, so the room can tell theirs. And he decides from the gut. That's not a Ravenclaw. A Ravenclaw would write a thesis on the gut.",
+   why:"Gryffindor courage isn't a sword fight. It's walking first into the room nobody wants to enter, and holding the door once you're in. The badger is in him too: the rituals, the family, the brothers, every week whether anyone claps or not. Most lions burn out. This one has a badger tending the fire.",
+   heat:"🤣 A lion who composts. 🤣 The Hat lingered on Slytherin for one second, and that's the part worth noticing: here is a man who would rather walk through fire than write a sales email. Even Harry had a little snake in him. Turned out fine."},
+  {name:"Joe Hawley", aka:"Brother Joseph", house:"huf", verdict:"Hufflepuff",
+   think:["Oh. Oh, I know this one...","Smells like rain on good soil...","No need to think. I recognize him."],
+   says:"Earth. Obviously earth. The man is land. He's not a steward of the soil, he's the soil's favorite uncle. I didn't sort him. I recognized him.",
+   why:"Hufflepuff is the house of the host: the one who keeps the fire going and makes sure everyone has somewhere to sit. Joe opens his ground to strangers, built a church on it, and calls good brothers forward. Warm, steady, and rooted deeper than the trees on his land.",
+   heat:"🤣 The only Hufflepuff in history who hosts the feast, owns the land the feast is on, and still walks around asking if everyone got enough. 🤣 The badger's growth edge is the one every host forgets: let yourself be held as well as you hold."},
+  {name:"Austin West", house:"sly", verdict:"Slytherin",
+   think:["Ah. A laser...","He's already planning next year, isn't he...","Ambition. The good kind. Sssssss..."],
+   says:"Water, moving with intent. He found the point and kept going. He plans a year of retreats the way a general plans a campaign. Ambition, vision, leadership. Slytherin, and I mean that as the highest compliment a snake has ever been paid.",
+   why:"Slytherin got its reputation from one guy with no nose. Its real gifts are ambition, resourcefulness and the will to build something that lasts. Austin is the laser: bring him the specific thing and he'll have it built, mapped and on the calendar before you finish your coffee.",
+   heat:"🤣 He traded \"I don't care\" for \"I'm unattached.\" That's a snake shedding his skin in front of witnesses, and the new skin is very good. 🤣 The test for every Slytherin: does the empire still have a room for the man who built it?"},
+  {name:"Tyler Drake", aka:"Tyzen", house:"rav", verdict:"Ravenclaw",
+   think:["A tech mind...","...and a filmmaker's eye. Unusual pairing...","He saw this whole Sorting before I did."],
+   says:"Air, with a lens. A tech mind and a filmmaker's eye. He sees the frame before the shot exists. He's also the one who pointed Christopher toward the AI that's writing this page.",
+   why:"Ravenclaw is the house of the eye and the mind: the ones who see how things connect before anyone else does. Tyler takes the real technical detail with no translation needed, and he's the one you send people to for the creative eye.",
+   heat:"🤣 He handed Christopher the key to the library, and the library made this page. Blame Tyler. 🤣 The classic Ravenclaw twist: he makes everyone else visible and keeps forgetting to point the camera at himself. Turn it around, brother. The tower has a beautiful view, and it deserves a front door."},
+  {name:"Chris Jepson", short:"Jepson", house:"huf", verdict:"Hufflepuff",
+   think:["Hmm. A family man...","...who lost the groove and found it again...","Oh. Oh, that's a badger."],
+   says:"A family man who found his groove again. Do you know how rare that is? Most men lose the groove and buy a boat. This one went home, got back in step, and brought the whole house with him. Hufflepuff.",
+   why:"Hufflepuff is the house of the ones who stay. Not the flashy comeback, the real one: showing up for the people at his own table until the rhythm comes back on its own. That's earth. You can't fake a groove. You can only keep walking until your feet find it again.",
+   heat:"🤣 The Hat needed a full Hatstall and a character reference from Christopher to sort a man whose whole personality is \"loyal.\" Embarrassing for everyone. 🤣 The badger's edge: now that the groove is back, guard it like a badger guards the burrow. Every calendar on earth will try to borrow it."},
+  {name:"Jordan Rahme", house:"sly", verdict:"Slytherin",
+   think:["Lion? Feels like a lion...","No. Wait. Listen to that hiss...","He'll hurt your feelings to save your life...","Sssssslytherin."],
+   says:"I almost said Gryffindor. Then I listened. This one will hurt your feelings on purpose if that's what it takes to be a real friend, and he has a two-word answer for anything standing between him and what he wants. The second word is \"you.\" Slytherin.",
+   why:"Slytherin's real gift is loyalty with teeth. A snake doesn't flatter his friends. He tells them the truth and lets them be mad about it, because he'd rather lose your comfort than lose you. Jordan is the brother who says the thing nobody else at the fire will say. And he still parties like the rules were a rumor. Turns out snakes know how to have fun too.",
+   heat:"🤣 The Hat had him in Gryffindor for one whole message before Christopher overruled it. First time in a thousand years somebody sorted the Hat. 🤣 The snake's edge: the honesty is the gift, the aim is the lesson. Truth with teeth heals when it bites the pattern, not the person. Keep the fangs, brother. Just know which way they point."}
+];
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const EL = {fire:"M50 20 L72 58 L28 58 Z", earth:"M28 26 L72 26 L50 64 Z M35 38 L65 38", air:"M50 20 L72 58 L28 58 Z M35 46 L65 46", water:"M28 26 L72 26 L50 64 Z"};
+const BY_EL = {fire:"gry", earth:"huf", air:"rav", water:"sly"};
+function crestSVG(h){
+  const inner = h.el
+    ? `<path class="tri" d="${EL[h.el.replace('el-','')]}"/>`
+    : `<g transform="translate(26 14) scale(.24)"><use href="#hat" width="200" height="200"/></g>`;
+  return `<svg class="crest" viewBox="0 0 100 112" aria-hidden="true"><path class="shield" d="M10 10 H90 V58 C90 84 70 100 50 108 C30 100 10 84 10 58 Z"/><circle class="ring" cx="50" cy="44" r="31"/>${inner}<circle cx="50" cy="88" r="13" fill="#161d10" stroke="${h.c}" stroke-width="2"/><text class="animal" x="50" y="96" text-anchor="middle">${h.animal}</text></svg>`;
+}
+document.querySelectorAll('.crestslot').forEach(s=>{ s.innerHTML = crestSVG(H[BY_EL[s.dataset.el]]); });
+
+const wrap = document.getElementById('cards');
+BROTHERS.forEach((b,i)=>{
+  const h = H[b.house];
+  const el = document.createElement('article');
+  el.className='card';
+  el.style.setProperty('--c',h.c); el.style.setProperty('--c2',h.c2);
+  el.innerHTML = `
+    <div class="top">
+      <svg class="minihat" viewBox="0 0 200 200" aria-hidden="true"><use href="#hat"/></svg>
+      ${crestSVG(h)}
+      <div><div class="name">${b.name}${b.aka?`<span class="aka">${b.aka}</span>`:''}</div>
+      <div class="verdict">Not yet sorted</div></div>
+    </div>
+    <div class="think"></div>
+    <button class="btn sortbtn">Put the Hat on</button>
+    <div class="body">
+      <div class="hatsays">${b.stage?`<span class="stage">${b.stage}</span>`:''}"${b.says}"</div>
+      <div class="lbl">Why</div><p>${b.why}</p>
+      <div class="lbl">The edge</div><p class="heat">${b.heat}</p>
+    </div>`;
+  el.querySelector('.sortbtn').addEventListener('click',()=>sort(el,b));
+  b.el = el;
+  wrap.appendChild(el);
+});
+
+function sort(el,b){
+  if(el.classList.contains('revealed')||el.classList.contains('thinking')) return Promise.resolve();
+  const think = el.querySelector('.think');
+  const lines = b.think;
+  const step = reduce ? 0 : (b.house==='stall' ? 1100 : 850);
+  el.classList.add('thinking');
+  return new Promise(res=>{
+    let k=0;
+    const tick=()=>{
+      if(k<lines.length){ think.textContent=lines[k++]; setTimeout(tick,step); }
+      else{
+        el.classList.remove('thinking'); el.classList.add('revealed');
+        const verdict = el.querySelector('.verdict');
+        verdict.textContent = b.house==='stall' ? b.verdict : b.verdict.toUpperCase() + '!';
+        think.textContent = b.house==='stall' ? 'HATSTALL.' : `${H[b.house].name.toUpperCase()}!`;
+        burst(el, H[b.house].conf);
+        setSpeech(b);
+        res();
+      }
+    };
+    tick();
+  });
+}
+
+const speech = document.getElementById('speech');
+function setSpeech(b){
+  speech.style.opacity=0;
+  setTimeout(()=>{
+    speech.textContent = b.house==='stall' ? `${b.short||b.name.split(' ')[0]}... I need a story.` : `${H[b.house].name}! Obviously.`;
+    speech.style.opacity=1;
+  },300);
+}
+
+document.getElementById('sortAll').addEventListener('click',async()=>{
+  for(const b of BROTHERS){ b.el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'}); await sort(b.el,b); await new Promise(r=>setTimeout(r,reduce?0:450)); }
+});
+document.getElementById('resetAll').addEventListener('click',()=>{
+  BROTHERS.forEach(b=>{ b.el.classList.remove('revealed','thinking'); b.el.querySelector('.think').textContent=''; b.el.querySelector('.verdict').textContent='Not yet sorted'; });
+  speech.textContent='Hmm. Difficult. Very difficult.';
+});
+
+/* twinkling stars */
+const stars=document.getElementById('stars');
+for(let i=0;i<46;i++){
+  const s=document.createElement('span'); s.className='star';
+  s.style.left=Math.random()*100+'%'; s.style.top=Math.random()*100+'%';
+  s.style.setProperty('--d',(3+Math.random()*5)+'s'); s.style.setProperty('--w',(Math.random()*6)+'s');
+  stars.appendChild(s);
+}
+
+/* confetti in house colours */
+const cv=document.getElementById('confetti'), cx=cv.getContext('2d');
+let parts=[], running=false;
+function size(){ cv.width=innerWidth*devicePixelRatio; cv.height=innerHeight*devicePixelRatio; cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0); }
+size(); addEventListener('resize',size);
+function burst(el,cols){
+  if(reduce) return;
+  const r=el.getBoundingClientRect(), ox=r.left+60, oy=r.top+50;
+  for(let i=0;i<90;i++){
+    const a=Math.random()*Math.PI*2, v=3+Math.random()*7;
+    parts.push({x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v-4,g:.22,s:3+Math.random()*5,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length],life:90+Math.random()*50,star:Math.random()<.25});
+  }
+  if(!running){ running=true; requestAnimationFrame(loop); }
+}
+function loop(){
+  cx.clearRect(0,0,innerWidth,innerHeight);
+  parts=parts.filter(p=>p.life>0);
+  for(const p of parts){
+    p.vy+=p.g; p.vx*=.985; p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; p.life--;
+    cx.save(); cx.globalAlpha=Math.min(1,p.life/40); cx.translate(p.x,p.y); cx.rotate(p.r); cx.fillStyle=p.c;
+    if(p.star){ cx.beginPath(); for(let j=0;j<5;j++){ const a=j*1.2566-1.5708; cx.lineTo(Math.cos(a)*p.s,Math.sin(a)*p.s); const b=a+.6283; cx.lineTo(Math.cos(b)*p.s*.45,Math.sin(b)*p.s*.45);} cx.closePath(); cx.fill(); }
+    else cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);
+    cx.restore();
+  }
+  if(parts.length) requestAnimationFrame(loop); else { running=false; cx.clearRect(0,0,innerWidth,innerHeight); }
+}
+</script>
+</body>
+</html>
